@@ -1,0 +1,12 @@
+Catatan verifikasi & output yang diharapkan:
+
+Sqoop:
+- Setelah import, periksa HDFS: hdfs dfs -ls /user/hadoop/employees
+- Isi file: hdfs dfs -cat /user/hadoop/employees/part-m-00000
+  expected: 1,Andi  (CSV-like)
+
+Flume:
+- Saat menjalankan agent dan mengirim pesan melalui nc/telnet ke port 44444, output konsol Flume harus menampilkan event log berisi pesan Anda.
+
+Kafka:
+- Setelah membuat topic dan menjalankan producer -> consumer, pesan yang Anda ketik di producer akan muncul di consumer (real-time).
